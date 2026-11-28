@@ -1,0 +1,9 @@
+herdr-oneshot
+
+This repository repackages herdr (https://github.com/herdrdev/herdr), made by the herdr authors and licensed under
+the Apache License, Version 2.0 (see LICENSE). herdr-install.sh embeds the official, UNMODIFIED herdr Linux release
+binaries (x86_64 and aarch64) of the version named in that file, gzip-compressed and base64-encoded; installing
+verifies each one against the SHA-256 recorded on the official GitHub release.
+
+This repository is not affiliated with or endorsed by the herdr authors. The scripts in this repository
+(make_installer.py, fetch_release.py, tests/) are also offered under the Apache License, Version 2.0.
